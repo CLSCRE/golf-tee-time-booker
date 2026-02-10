@@ -1,0 +1,28 @@
+{
+  "name": "golf-tee-time-booker",
+  "version": "1.0.0",
+  "description": "Automated tee time booking for Rancho Park Golf Course via EZLinks",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test-login": "tsx src/index.ts --test-login",
+    "test-captcha": "tsx src/index.ts --test-captcha",
+    "dry-run": "tsx src/index.ts --day saturday --skip-wait --dry-run"
+  },
+  "dependencies": {
+    "2captcha-ts": "^2.4.1",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.14",
+    "puppeteer-real-browser": "^1.4.4",
+    "winston": "^3.14.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/nodemailer": "^6.4.16",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
